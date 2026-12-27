@@ -1,0 +1,4 @@
+interface:
+  display_name: "校园宣传片 · 校徽成形"
+  short_description: "按不同学校的校徽、题字、地标与校园文化制作专属宣传短片并导出视频"
+  default_prompt: "请用 $campus-emblem-film，根据我学校的校徽、校门与校园风景，制作一支具有本校特色的宣传片。"
